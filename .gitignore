@@ -1,0 +1,12 @@
+/output/
+/generated/
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+/.vscode/
+/notebook.ipynb
+/data/fig2/time_average.csv
+/data/fig3/reference_fits.csv
+/data/fig3/reference_minima.csv
+/data/fig4/trotter_benchmarks.csv

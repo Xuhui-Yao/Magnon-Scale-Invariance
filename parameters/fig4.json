@@ -1,0 +1,1118 @@
+{
+  "scale_convention": "smallest packet lambda=1; actual release time=lambda**(alpha-1)*t",
+  "stages": {
+    "static": [
+      {
+        "stage": "static",
+        "scale": 1.0,
+        "L": 180,
+        "J": 1.0,
+        "alpha_prep": 3.0,
+        "centers": [
+          79.0,
+          100.0
+        ],
+        "sigma": 5.0,
+        "cap": 12.0,
+        "curvature_bounds": null
+      },
+      {
+        "stage": "static",
+        "scale": 1.5,
+        "L": 180,
+        "J": 1.0,
+        "alpha_prep": 3.0,
+        "centers": [
+          73.75,
+          105.25
+        ],
+        "sigma": 7.5,
+        "cap": 12.0,
+        "curvature_bounds": null
+      },
+      {
+        "stage": "static",
+        "scale": 2.0,
+        "L": 180,
+        "J": 1.0,
+        "alpha_prep": 3.0,
+        "centers": [
+          68.5,
+          110.5
+        ],
+        "sigma": 10.0,
+        "cap": 12.0,
+        "curvature_bounds": null
+      },
+      {
+        "stage": "static",
+        "scale": 2.5,
+        "L": 180,
+        "J": 1.0,
+        "alpha_prep": 3.0,
+        "centers": [
+          63.25,
+          115.75
+        ],
+        "sigma": 12.5,
+        "cap": 12.0,
+        "curvature_bounds": null
+      },
+      {
+        "stage": "static",
+        "scale": 3.0,
+        "L": 180,
+        "J": 1.0,
+        "alpha_prep": 3.0,
+        "centers": [
+          58.0,
+          121.0
+        ],
+        "sigma": 15.0,
+        "cap": 12.0,
+        "curvature_bounds": null
+      }
+    ],
+    "preparation": [
+      {
+        "stage": "preparation",
+        "scale": 1.0,
+        "static_job": {
+          "stage": "static",
+          "scale": 1.0,
+          "L": 180,
+          "J": 1.0,
+          "alpha_prep": 3.0,
+          "centers": [
+            79.0,
+            100.0
+          ],
+          "sigma": 5.0,
+          "cap": 12.0,
+          "curvature_bounds": null
+        },
+        "k": 0.3,
+        "short_time": 20.0,
+        "final_time": 25.0,
+        "coarse_dt": 0.5,
+        "fine_dt": 0.25,
+        "initial_curvature": 2.0,
+        "initial_centers": [
+          79,
+          100
+        ],
+        "center_motion_start": 0.2,
+        "renormalize_each_step": true,
+        "fidelity_threshold": 0.95,
+        "convergence_tolerance": 0.001
+      },
+      {
+        "stage": "preparation",
+        "scale": 1.5,
+        "static_job": {
+          "stage": "static",
+          "scale": 1.5,
+          "L": 180,
+          "J": 1.0,
+          "alpha_prep": 3.0,
+          "centers": [
+            73.75,
+            105.25
+          ],
+          "sigma": 7.5,
+          "cap": 12.0,
+          "curvature_bounds": null
+        },
+        "k": 0.19999999999999998,
+        "short_time": 68.0,
+        "final_time": 90.0,
+        "coarse_dt": 0.5,
+        "fine_dt": 0.25,
+        "initial_curvature": 2.0,
+        "initial_centers": [
+          74,
+          105
+        ],
+        "center_motion_start": 0.2,
+        "renormalize_each_step": true,
+        "fidelity_threshold": 0.95,
+        "convergence_tolerance": 0.001
+      },
+      {
+        "stage": "preparation",
+        "scale": 2.0,
+        "static_job": {
+          "stage": "static",
+          "scale": 2.0,
+          "L": 180,
+          "J": 1.0,
+          "alpha_prep": 3.0,
+          "centers": [
+            68.5,
+            110.5
+          ],
+          "sigma": 10.0,
+          "cap": 12.0,
+          "curvature_bounds": null
+        },
+        "k": 0.15,
+        "short_time": 165.0,
+        "final_time": 170.0,
+        "coarse_dt": 0.5,
+        "fine_dt": 0.25,
+        "initial_curvature": 2.0,
+        "initial_centers": [
+          69,
+          110
+        ],
+        "center_motion_start": 0.2,
+        "renormalize_each_step": true,
+        "fidelity_threshold": 0.95,
+        "convergence_tolerance": 0.001
+      },
+      {
+        "stage": "preparation",
+        "scale": 2.5,
+        "static_job": {
+          "stage": "static",
+          "scale": 2.5,
+          "L": 180,
+          "J": 1.0,
+          "alpha_prep": 3.0,
+          "centers": [
+            63.25,
+            115.75
+          ],
+          "sigma": 12.5,
+          "cap": 12.0,
+          "curvature_bounds": null
+        },
+        "k": 0.12,
+        "short_time": 315.0,
+        "final_time": 320.0,
+        "coarse_dt": 0.5,
+        "fine_dt": 0.25,
+        "initial_curvature": 2.0,
+        "initial_centers": [
+          64,
+          115
+        ],
+        "center_motion_start": 0.2,
+        "renormalize_each_step": true,
+        "fidelity_threshold": 0.95,
+        "convergence_tolerance": 0.001
+      },
+      {
+        "stage": "preparation",
+        "scale": 3.0,
+        "static_job": {
+          "stage": "static",
+          "scale": 3.0,
+          "L": 180,
+          "J": 1.0,
+          "alpha_prep": 3.0,
+          "centers": [
+            58.0,
+            121.0
+          ],
+          "sigma": 15.0,
+          "cap": 12.0,
+          "curvature_bounds": null
+        },
+        "k": 0.09999999999999999,
+        "short_time": 520.0,
+        "final_time": 550.0,
+        "coarse_dt": 0.5,
+        "fine_dt": 0.25,
+        "initial_curvature": 2.0,
+        "initial_centers": [
+          59,
+          120
+        ],
+        "center_motion_start": 0.2,
+        "renormalize_each_step": true,
+        "fidelity_threshold": 0.95,
+        "convergence_tolerance": 0.001
+      }
+    ],
+    "reference": [
+      {
+        "stage": "reference",
+        "scale": 1.0,
+        "preparation_job": {
+          "stage": "preparation",
+          "scale": 1.0,
+          "static_job": {
+            "stage": "static",
+            "scale": 1.0,
+            "L": 180,
+            "J": 1.0,
+            "alpha_prep": 3.0,
+            "centers": [
+              79.0,
+              100.0
+            ],
+            "sigma": 5.0,
+            "cap": 12.0,
+            "curvature_bounds": null
+          },
+          "k": 0.3,
+          "short_time": 20.0,
+          "final_time": 25.0,
+          "coarse_dt": 0.5,
+          "fine_dt": 0.25,
+          "initial_curvature": 2.0,
+          "initial_centers": [
+            79,
+            100
+          ],
+          "center_motion_start": 0.2,
+          "renormalize_each_step": true,
+          "fidelity_threshold": 0.95,
+          "convergence_tolerance": 0.001
+        },
+        "model": "homogeneous",
+        "Jz": 2.4,
+        "alpha": 1.75,
+        "common_time": 3.9482220388574776
+      },
+      {
+        "stage": "reference",
+        "scale": 1.5,
+        "preparation_job": {
+          "stage": "preparation",
+          "scale": 1.5,
+          "static_job": {
+            "stage": "static",
+            "scale": 1.5,
+            "L": 180,
+            "J": 1.0,
+            "alpha_prep": 3.0,
+            "centers": [
+              73.75,
+              105.25
+            ],
+            "sigma": 7.5,
+            "cap": 12.0,
+            "curvature_bounds": null
+          },
+          "k": 0.19999999999999998,
+          "short_time": 68.0,
+          "final_time": 90.0,
+          "coarse_dt": 0.5,
+          "fine_dt": 0.25,
+          "initial_curvature": 2.0,
+          "initial_centers": [
+            74,
+            105
+          ],
+          "center_motion_start": 0.2,
+          "renormalize_each_step": true,
+          "fidelity_threshold": 0.95,
+          "convergence_tolerance": 0.001
+        },
+        "model": "homogeneous",
+        "Jz": 2.4,
+        "alpha": 1.75,
+        "common_time": 3.9482220388574776
+      },
+      {
+        "stage": "reference",
+        "scale": 2.0,
+        "preparation_job": {
+          "stage": "preparation",
+          "scale": 2.0,
+          "static_job": {
+            "stage": "static",
+            "scale": 2.0,
+            "L": 180,
+            "J": 1.0,
+            "alpha_prep": 3.0,
+            "centers": [
+              68.5,
+              110.5
+            ],
+            "sigma": 10.0,
+            "cap": 12.0,
+            "curvature_bounds": null
+          },
+          "k": 0.15,
+          "short_time": 165.0,
+          "final_time": 170.0,
+          "coarse_dt": 0.5,
+          "fine_dt": 0.25,
+          "initial_curvature": 2.0,
+          "initial_centers": [
+            69,
+            110
+          ],
+          "center_motion_start": 0.2,
+          "renormalize_each_step": true,
+          "fidelity_threshold": 0.95,
+          "convergence_tolerance": 0.001
+        },
+        "model": "homogeneous",
+        "Jz": 2.4,
+        "alpha": 1.75,
+        "common_time": 3.9482220388574776
+      },
+      {
+        "stage": "reference",
+        "scale": 2.5,
+        "preparation_job": {
+          "stage": "preparation",
+          "scale": 2.5,
+          "static_job": {
+            "stage": "static",
+            "scale": 2.5,
+            "L": 180,
+            "J": 1.0,
+            "alpha_prep": 3.0,
+            "centers": [
+              63.25,
+              115.75
+            ],
+            "sigma": 12.5,
+            "cap": 12.0,
+            "curvature_bounds": null
+          },
+          "k": 0.12,
+          "short_time": 315.0,
+          "final_time": 320.0,
+          "coarse_dt": 0.5,
+          "fine_dt": 0.25,
+          "initial_curvature": 2.0,
+          "initial_centers": [
+            64,
+            115
+          ],
+          "center_motion_start": 0.2,
+          "renormalize_each_step": true,
+          "fidelity_threshold": 0.95,
+          "convergence_tolerance": 0.001
+        },
+        "model": "homogeneous",
+        "Jz": 2.4,
+        "alpha": 1.75,
+        "common_time": 3.9482220388574776
+      },
+      {
+        "stage": "reference",
+        "scale": 3.0,
+        "preparation_job": {
+          "stage": "preparation",
+          "scale": 3.0,
+          "static_job": {
+            "stage": "static",
+            "scale": 3.0,
+            "L": 180,
+            "J": 1.0,
+            "alpha_prep": 3.0,
+            "centers": [
+              58.0,
+              121.0
+            ],
+            "sigma": 15.0,
+            "cap": 12.0,
+            "curvature_bounds": null
+          },
+          "k": 0.09999999999999999,
+          "short_time": 520.0,
+          "final_time": 550.0,
+          "coarse_dt": 0.5,
+          "fine_dt": 0.25,
+          "initial_curvature": 2.0,
+          "initial_centers": [
+            59,
+            120
+          ],
+          "center_motion_start": 0.2,
+          "renormalize_each_step": true,
+          "fidelity_threshold": 0.95,
+          "convergence_tolerance": 0.001
+        },
+        "model": "homogeneous",
+        "Jz": 2.4,
+        "alpha": 1.75,
+        "common_time": 3.9482220388574776
+      }
+    ],
+    "hybrid": [
+      {
+        "stage": "hybrid",
+        "scale": 1.0,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 1.0,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 1.0,
+            "static_job": {
+              "stage": "static",
+              "scale": 1.0,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                79.0,
+                100.0
+              ],
+              "sigma": 5.0,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.3,
+            "short_time": 20.0,
+            "final_time": 25.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              79,
+              100
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.2
+      },
+      {
+        "stage": "hybrid",
+        "scale": 1.0,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 1.0,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 1.0,
+            "static_job": {
+              "stage": "static",
+              "scale": 1.0,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                79.0,
+                100.0
+              ],
+              "sigma": 5.0,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.3,
+            "short_time": 20.0,
+            "final_time": 25.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              79,
+              100
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.1
+      },
+      {
+        "stage": "hybrid",
+        "scale": 1.0,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 1.0,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 1.0,
+            "static_job": {
+              "stage": "static",
+              "scale": 1.0,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                79.0,
+                100.0
+              ],
+              "sigma": 5.0,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.3,
+            "short_time": 20.0,
+            "final_time": 25.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              79,
+              100
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.05
+      },
+      {
+        "stage": "hybrid",
+        "scale": 1.5,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 1.5,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 1.5,
+            "static_job": {
+              "stage": "static",
+              "scale": 1.5,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                73.75,
+                105.25
+              ],
+              "sigma": 7.5,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.19999999999999998,
+            "short_time": 68.0,
+            "final_time": 90.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              74,
+              105
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.2
+      },
+      {
+        "stage": "hybrid",
+        "scale": 1.5,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 1.5,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 1.5,
+            "static_job": {
+              "stage": "static",
+              "scale": 1.5,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                73.75,
+                105.25
+              ],
+              "sigma": 7.5,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.19999999999999998,
+            "short_time": 68.0,
+            "final_time": 90.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              74,
+              105
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.1
+      },
+      {
+        "stage": "hybrid",
+        "scale": 1.5,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 1.5,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 1.5,
+            "static_job": {
+              "stage": "static",
+              "scale": 1.5,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                73.75,
+                105.25
+              ],
+              "sigma": 7.5,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.19999999999999998,
+            "short_time": 68.0,
+            "final_time": 90.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              74,
+              105
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.05
+      },
+      {
+        "stage": "hybrid",
+        "scale": 2.0,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 2.0,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 2.0,
+            "static_job": {
+              "stage": "static",
+              "scale": 2.0,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                68.5,
+                110.5
+              ],
+              "sigma": 10.0,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.15,
+            "short_time": 165.0,
+            "final_time": 170.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              69,
+              110
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.2
+      },
+      {
+        "stage": "hybrid",
+        "scale": 2.0,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 2.0,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 2.0,
+            "static_job": {
+              "stage": "static",
+              "scale": 2.0,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                68.5,
+                110.5
+              ],
+              "sigma": 10.0,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.15,
+            "short_time": 165.0,
+            "final_time": 170.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              69,
+              110
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.1
+      },
+      {
+        "stage": "hybrid",
+        "scale": 2.0,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 2.0,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 2.0,
+            "static_job": {
+              "stage": "static",
+              "scale": 2.0,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                68.5,
+                110.5
+              ],
+              "sigma": 10.0,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.15,
+            "short_time": 165.0,
+            "final_time": 170.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              69,
+              110
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.05
+      },
+      {
+        "stage": "hybrid",
+        "scale": 2.5,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 2.5,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 2.5,
+            "static_job": {
+              "stage": "static",
+              "scale": 2.5,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                63.25,
+                115.75
+              ],
+              "sigma": 12.5,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.12,
+            "short_time": 315.0,
+            "final_time": 320.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              64,
+              115
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.2
+      },
+      {
+        "stage": "hybrid",
+        "scale": 2.5,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 2.5,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 2.5,
+            "static_job": {
+              "stage": "static",
+              "scale": 2.5,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                63.25,
+                115.75
+              ],
+              "sigma": 12.5,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.12,
+            "short_time": 315.0,
+            "final_time": 320.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              64,
+              115
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.1
+      },
+      {
+        "stage": "hybrid",
+        "scale": 2.5,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 2.5,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 2.5,
+            "static_job": {
+              "stage": "static",
+              "scale": 2.5,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                63.25,
+                115.75
+              ],
+              "sigma": 12.5,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.12,
+            "short_time": 315.0,
+            "final_time": 320.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              64,
+              115
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.05
+      },
+      {
+        "stage": "hybrid",
+        "scale": 3.0,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 3.0,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 3.0,
+            "static_job": {
+              "stage": "static",
+              "scale": 3.0,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                58.0,
+                121.0
+              ],
+              "sigma": 15.0,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.09999999999999999,
+            "short_time": 520.0,
+            "final_time": 550.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              59,
+              120
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.2
+      },
+      {
+        "stage": "hybrid",
+        "scale": 3.0,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 3.0,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 3.0,
+            "static_job": {
+              "stage": "static",
+              "scale": 3.0,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                58.0,
+                121.0
+              ],
+              "sigma": 15.0,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.09999999999999999,
+            "short_time": 520.0,
+            "final_time": 550.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              59,
+              120
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.1
+      },
+      {
+        "stage": "hybrid",
+        "scale": 3.0,
+        "reference_job": {
+          "stage": "reference",
+          "scale": 3.0,
+          "preparation_job": {
+            "stage": "preparation",
+            "scale": 3.0,
+            "static_job": {
+              "stage": "static",
+              "scale": 3.0,
+              "L": 180,
+              "J": 1.0,
+              "alpha_prep": 3.0,
+              "centers": [
+                58.0,
+                121.0
+              ],
+              "sigma": 15.0,
+              "cap": 12.0,
+              "curvature_bounds": null
+            },
+            "k": 0.09999999999999999,
+            "short_time": 520.0,
+            "final_time": 550.0,
+            "coarse_dt": 0.5,
+            "fine_dt": 0.25,
+            "initial_curvature": 2.0,
+            "initial_centers": [
+              59,
+              120
+            ],
+            "center_motion_start": 0.2,
+            "renormalize_each_step": true,
+            "fidelity_threshold": 0.95,
+            "convergence_tolerance": 0.001
+          },
+          "model": "homogeneous",
+          "Jz": 2.4,
+          "alpha": 1.75,
+          "common_time": 3.9482220388574776
+        },
+        "dt_target": 0.05
+      }
+    ]
+  }
+}
